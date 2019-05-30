@@ -1,2 +1,2 @@
 Welcome to the django-blockthem wiki!
-https://sites.google.com/iteo.com/test/home
+http://192.168.1.111/Yr58EWTA
